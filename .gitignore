@@ -1,0 +1,89 @@
+# Virtual environments
+env/
+venv/
+.venv/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Coverage reports
+.coverage
+htmlcov/
+.pytest_cache/
+coverage.xml
+
+# IDE files
+.ropeproject
+.idea/
+.vscode/
+*.sublime-*
+atlassian-ide-plugin.xml
+.project
+.pydevproject
+
+# Database files
+*.sqlite3
+*.db
+db.sqlite3
+
+# Python artifacts
+*.py[cod]
+__pycache__/
+*.pyo
+*.pyd
+.Python
+
+# Temporary files
+*.swp
+*.swo
+*~
+*.bak
+*.tmp
+.cache/
+
+# Documentation build
+*.aux
+*.log
+*.toc
+_static/
+_build/
+
+# Translation files (compiled)
+*.mo
+
+# Local configurations
+.secret
+pretixeu/
+local/
+pretix.cfg
+
+# Data directory (created at runtime)
+data/
+src/data/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node modules (if using frontend tools)
+node_modules/
+
+# Log files (runtime logs, not documentation)
+logs/
+pretix.log
+csp.log
+
+# Media uploads (development)
+media/
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+

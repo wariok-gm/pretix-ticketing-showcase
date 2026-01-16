@@ -1,0 +1,32 @@
+{% extends "pretixcontrol/auth/base.html" %}
+{% load bootstrap3 %}
+{% load i18n %}
+{% load static %}
+{% block content %}
+    <div class="form-signin" action="" method="post">
+        <h3>{% trans "Welcome to Pretix!" %}</h3>
+        <p>
+            {% blocktrans trimmed with a_attr="href='https://pretix.eu'" %}
+                This is a self-hosted installation of <a {{ a_attr }} target="_blank" rel="noopener">pretix</a>,
+                a professional open-source ticket sales platform used for thousands of events worldwide.
+            {% endblocktrans %}
+        </p>
+        <p>
+            {% blocktrans trimmed %}
+                Looking to purchase tickets? Navigate directly to an event or organizer page using their specific link.
+            {% endblocktrans %}
+        </p>
+        <p>
+            {% blocktrans trimmed with a_attr="href='/control/'" %}
+                Event organizers can <a {{ a_attr }}>access the admin dashboard</a> to manage events, tickets, and orders.
+            {% endblocktrans %}
+        </p>
+        <hr style="margin: 20px 0;">
+        <h4>{% trans "Demo Events" %}</h4>
+        <ul style="list-style: none; padding: 0;">
+            <li><a href="/techevents/techconf2025/">TechConf 2025</a> - {% trans "Technology Conference" %}</li>
+            <li><a href="/soundwave/summerbeats2025/">Summer Beats Festival 2025</a> - {% trans "Music Festival" %}</li>
+            <li><a href="/techevents/python-mastery/">Python Mastery Workshop Series</a> - {% trans "Workshop Series" %}</li>
+        </ul>
+    </div>
+{% endblock %}
